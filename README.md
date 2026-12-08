@@ -37,6 +37,13 @@ Review code changes with evidence-backed, actionable findings and a bias toward 
 npx skills add primeapple/skills -g --skill code-review
 ```
 
+## `agent-commit`
+Guidelines on commits done by agents (`Assisted-by` trailer, prefix commit with ticket number, etc)
+
+```sh
+npx skills add primeapple/skills -g --skill agent-commit
+```
+
 ## `agents-wishlist`
 Collect environment and infrastructure needs agents hit, with evidence and possible fixes in a local Markdown wish list.
 
